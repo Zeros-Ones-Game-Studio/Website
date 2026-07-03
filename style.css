@@ -237,6 +237,21 @@ a {
   border-top: 1px solid rgba(74, 148, 74, 0.2);
   color: var(--muted);
   text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+}
+
+.site-footer a {
+  color: var(--muted);
+  margin-right: 0;
+}
+
+.site-footer p {
+  margin: 0;
+  display: inline;
 }
 
 .row {
